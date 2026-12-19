@@ -1,0 +1,91 @@
+---
+import '../styles/global.css';
+const links = {
+  linkedin: 'https://www.linkedin.com/in/amardeep033/',
+  github: 'https://github.com/amardeep033',
+  barbrelay: 'https://barbrelay.deep033.dev/',
+  source: 'https://github.com/amardeep033/barbrelay',
+  learnrust: 'https://learn-rust-from-first-principles.deep033.dev/',
+  resume: '/Amardeep_Kumar_SDE2_Surya_FinTech_Resume.pdf',
+};
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Amardeep Kumar — Backend and Platform Engineer building distributed systems, execution platforms, and high-performance data-processing systems." />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Amardeep Kumar — Backend & Platform Engineer</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+      <nav class="container navigation" aria-label="Main navigation">
+        <a class="brand" href="#top">deep033<span>.dev</span></a>
+        <div class="nav-links"><a href="#experience">Experience</a><a href="#work">Work</a><a href="#contact">Contact ↗</a></div>
+      </nav>
+    </header>
+    <main id="main" class="container">
+      <section class="intro" aria-labelledby="intro-title">
+        <p class="eyebrow"><span class="square" aria-hidden="true"></span> Bengaluru, India · Backend & platform</p>
+        <h1 id="intro-title">Amardeep<br />Kumar<span class="period">.</span></h1>
+        <div class="intro-bottom">
+          <p class="lead">I build the systems<br />behind the scenes.</p>
+          <p class="intro-description">Distributed systems, execution platforms, and fast data pipelines. Working with Rust and Java. Curious about how things work under the hood.</p>
+        </div>
+        <div class="intro-links">
+          <a class="resume-link" href={links.resume} target="_blank" rel="noopener noreferrer">View resume ↗</a>
+          <a href={links.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href={links.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </section>
+      <div class="tree-heading"><span class="eyebrow">A work in progress</span><span class="eyebrow">The timeline ↓</span></div>
+      <div class="tree">
+        <section class="tree-node" id="writing" aria-labelledby="writing-title">
+          <div class="node-meta"><span class="date">Ongoing</span><span class="category">Field notes</span></div>
+          <h2 id="writing-title">Learning out loud.</h2>
+          <p>Notes on distributed systems, Rust, Linux, and the details underneath.</p>
+          <div class="text-links"><a href="https://amardeep033.medium.com/" target="_blank" rel="noopener noreferrer">Read on Medium ↗</a><a href={links.linkedin} target="_blank" rel="noopener noreferrer">Engineering notes ↗</a></div>
+          <div class="branch planned"><span class="eyebrow">Ongoing · Live</span><h3>Learn Rust from First Principles</h3><p>An interactive platform for stepping through Rust code line-by-line to visualize stack/heap state.</p><a class="small" href={links.learnrust} target="_blank" rel="noopener noreferrer">learn-rust-from-first-principles.deep033.dev ↗</a></div>
+        </section>
+        <section class="tree-node current" id="experience" aria-labelledby="current-title">
+          <div class="node-meta"><span class="date">Oct 2025 — Present</span><span class="status">Now</span></div>
+          <h2 id="current-title">Building platforms.<br />Making things faster.</h2>
+          <p class="role-title">SDE 2 <span aria-hidden="true">/</span> Surya FinTech</p>
+          <p>Designing resource-aware execution across bare-metal and Kubernetes. Working on workflow architecture, configuration-driven ETL, DuckDB + Parquet, ClickHouse ingestion, gRPC, and OpenTelemetry.</p>
+          <div class="achievement"><strong>6–36× faster</strong><p>UAT execution after redesigning a hierarchical cost-allocation engine, with ~89% lower peak memory on a representative workload.</p></div>
+          <div class="branch"><span class="eyebrow">On my mind</span><p>Database internals, query engines, performance, and reliability.</p></div>
+        </section>
+        <section class="tree-node" id="work" aria-labelledby="work-title">
+          <div class="node-meta"><span class="date">Along the way</span><span class="category">Side project</span></div>
+          <h2 id="work-title">BarbRelay<span class="title-arrow" aria-hidden="true">↗</span></h2>
+          <p class="role-title">Reliable webhooks. Beyond the happy path.</p>
+          <p>A multi-tenant webhook delivery platform built with Java 21 and Spring Boot. Exploring transactional outboxes, at-least-once delivery, retries, dead-letter queues, reconciliation, distributed rate limits, circuit breaking, and tracing across async boundaries.</p>
+          <p class="stack">Java 21 / Spring Boot / PostgreSQL / RabbitMQ / Redis / gRPC / OpenTelemetry</p>
+          <dl class="metrics"><div><dt>1.68×</dt><dd>throughput scaling from 1 → 2 delivery instances</dd></div><div><dt>12/12</dt><dd>in-flight deliveries recovered in crash testing</dd></div></dl>
+          <div class="text-links"><a href={links.barbrelay} target="_blank" rel="noopener noreferrer">Visit project ↗</a><a href={links.source} target="_blank" rel="noopener noreferrer">Read the source ↗</a></div>
+        </section>
+        <section class="tree-node" aria-labelledby="previous-title">
+          <div class="node-meta"><span class="date">Oct 2023 — Sep 2025</span><span class="category">Experience</span></div>
+          <h2 id="previous-title">Closer to the metal.</h2>
+          <p class="role-title">SDE 1 <span aria-hidden="true">/</span> Surya FinTech</p>
+          <p>Built a configuration-driven Rust preprocessing and cashflow engine. Worked on dependency-aware orchestration, Tokio-based executor lifecycles, and persisted scheduling.</p>
+          <div class="achievement"><strong>85 → 10 min</strong><p>Processing time, with ~35% lower peak memory.</p></div>
+          <div class="branch"><span class="eyebrow">Built along the way</span><p>Reusable Rust infrastructure for protobuf I/O, MPSC pipelines, observability, and private crate distribution.</p></div>
+        </section>
+        <section class="tree-node last-node" aria-labelledby="interests-title">
+          <div class="node-meta"><span class="date">The common thread</span></div>
+          <h2 id="interests-title">Stay curious.</h2>
+          <p class="interest-list">Distributed systems. Execution platforms. Workflow orchestration. Performance engineering. Event-driven systems. Database & query engines. Observability & recovery.</p>
+          <div class="branch"><span class="eyebrow">Currently exploring</span><p>AI engineering, LLM fundamentals, RAG, embeddings, and vector search, with an interest in reliable AI-powered backend systems.</p></div>
+          <p class="end-note"><span aria-hidden="true">↳</span> More to build. More to figure out.</p>
+        </section>
+      </div>
+    </main>
+    <footer id="contact" class="container footer">
+      <div class="footer-top"><h2>Let’s connect<span>.</span></h2><a href={links.linkedin} target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="Connect on LinkedIn">↗</a></div>
+      <div class="footer-bottom"><span class="eyebrow">Amardeep Kumar · Bengaluru</span><div class="text-links"><a href={links.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href={links.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href={links.resume} target="_blank" rel="noopener noreferrer">Resume ↗</a></div><a class="back-top" href="#top">Back to top ↑</a></div>
+    </footer>
+  </body>
+</html>
